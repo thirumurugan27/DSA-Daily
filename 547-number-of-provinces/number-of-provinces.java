@@ -1,5 +1,5 @@
 class Solution {
-    public void dfs(int[][] graph,boolean[] vis,int st){
+    public void bfs(int[][] graph,boolean[] vis,int st){
         vis[st]=true;
         Queue<Integer> q=new LinkedList<>();
         q.offer(st);
@@ -18,7 +18,7 @@ class Solution {
         boolean[] vis=new boolean[n];
         for(int i=0;i<n;i++){
             if(!vis[i]){
-                dfs(graph,vis,i);
+                bfs(graph,vis,i);
                 ans++;
             }
         }
